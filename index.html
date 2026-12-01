@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" />
+    <meta name="description" content="Portfolio" />
+    <link rel="stylesheet" href="style.css" />
     <title>Portfolio</title>
   </head>
   <body>
-    <header id="main-hedear">
+    <header id="main-header">
       <svg
         class="site-logo"
         xmlns="http://www.w3.org/2000/svg"
@@ -54,21 +55,28 @@
         </p>
         <button class="button" type="button">Contactez-moi</button>
         <button class="bouton" type="button">Voir mes projets</button>
+        <img
+          src="/image/rinaldyanindhita-kebab-4489587_1920.webp"
+          alt="photo_profil"
+        />
       </section>
 
       <section class="compétences">
-        <li class="badge">HTML5 Sémentique</li>
-        <li class="badge">CSS3 / Flexbox</li>
-        <li class="badge">CSS Grid</li>
-        <li class="badge">Responsive design</li>
-        <li class="badge">Animation CSS</li>
-        <li class="badge1">Accssibilité WCAG</li>
-        <li class="badge1">Validation W3C</li>
-        <li class="badge1">Git / GitHub</li>
-        <li class="badge1">Maquettage Figma</li>
-        <li class="badge2">JavaScript</li>
-        <li class="badge2">PHP Orienté Objet</li>
-        <li class="badge2">SQL / MariaDB</li>
+        <h2>Compétences</h2>
+        <ul>
+          <li class="badge">HTML5 Sémentique</li>
+          <li class="badge">CSS3 / Flexbox</li>
+          <li class="badge">CSS Grid</li>
+          <li class="badge">Responsive design</li>
+          <li class="badge">Animation CSS</li>
+          <li class="badge1">Accssibilité WCAG</li>
+          <li class="badge1">Validation W3C</li>
+          <li class="badge1">Git / GitHub</li>
+          <li class="badge1">Maquettage Figma</li>
+          <li class="badge2">JavaScript</li>
+          <li class="badge2">PHP Orienté Objet</li>
+          <li class="badge2">SQL / MariaDB</li>
+        </ul>
       </section>
 
       <section class="experiences">
@@ -83,7 +91,7 @@
             </p>
           </li>
           <li>
-            <time datetime="2024-2026">2024 - 2026</time>
+            <time datetime="2024">2024 - 2026</time>
             <h3>Intégrateur Web Junior</h3>
             <h4>Studio Digital Centre</h4>
             <p>
@@ -92,7 +100,7 @@
             </p>
           </li>
           <li>
-            <time datetime="2022-2024">2022 - 2024</time>
+            <time datetime="2022">2022 - 2024</time>
             <h3>Assistant Support numérique</h3>
             <h4>TechServices Loiret</h4>
             <p>
@@ -105,44 +113,213 @@
 
       <section class="projets">
         <h3>Projet 1 — Café l'Atelier</h3>
-        <img class="image" src="/image/cafe.jpg" alt="tasse_de_cafe" />
+        <img class="image" src="image/cafe.jpg" alt="tasse_de_cafe" />
         <p>
           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam,
           illum vero eveniet in veniam magni cum quos quia fugit laboriosam
           excepturi quo totam ea itaque voluptatibus voluptas. Reprehenderit,
           dicta non?
         </p>
-        <li class="badge">HTML5</li>
-        <li class="badge1">Flexbox</li>
-        <li class="badge2">WGAC</li>
-        <li><a href="lien">Voir le projet →</a></li>
-
+        <ul>
+          <li class="badge">HTML5</li>
+          <li class="badge1">Flexbox</li>
+          <li class="badge2">WGAC</li>
+          <li><a href="lien">Voir le projet →</a></li>
+        </ul>
         <h3>Projet 2 — Webzine Tech</h3>
-        <img class="image" src="/image/ia.png" alt="representation_IA" />
+        <img class="image" src="image/ia.png" alt="representation_IA" />
         <p>
           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam,
           illum vero eveniet in veniam magni cum quos quia fugit laboriosam
           excepturi quo totam ea itaque voluptatibus voluptas. Reprehenderit,
           dicta non?
         </p>
-        <li class="badge">HTML5</li>
-        <li class="badge1">Flexbox</li>
-        <li class="badge2">WGAC</li>
-        <li><a href="lien">Voir le projet →</a></li>
-
+        <ul>
+          <li class="badge">HTML5</li>
+          <li class="badge1">Flexbox</li>
+          <li class="badge2">WGAC</li>
+          <li><a href="lien">Voir le projet →</a></li>
+        </ul>
         <h3>Projet 3 — Galerie Photo</h3>
-        <img class="image" src="/image/bully.webp" alt="tasse_de_cafe" />
+        <img class="image" src="image/bully.webp" alt="tasse_de_cafe" />
         <p>
           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam,
           illum vero eveniet in veniam magni cum quos quia fugit laboriosam
           excepturi quo totam ea itaque voluptatibus voluptas. Reprehenderit,
           dicta non?
         </p>
-        <li class="badge">HTML5</li>
-        <li class="badge1">CSS3</li>
-        <li class="badge2">Responsive</li>
-        <li><a href="lien">Voir le projet →</a></li>
+        <ul>
+          <li class="badge">HTML5</li>
+          <li class="badge1">CSS3</li>
+          <li class="badge2">Responsive</li>
+          <li><a href="lien">Voir le projet →</a></li>
+        </ul>
       </section>
     </main>
+    <footer id="main-footer">
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Un projet, une opportunité de stage ou d'emploi ? N'hésitez pas à me
+          contacter.
+        </p>
+
+        <address>
+          <ul>
+            <li>
+              <span><img src="/image/phone.webp" alt="telephone" /></span
+              >Téléphone<a href="tel:+33612345678">06 12 34 56 78</a>
+            </li>
+
+            <li>
+              <span><img src="/image/mail.webp" alt="email" /></span
+              >E-mail<br /><a href="mailto:alex.martin@exemple.fr"
+                >alex.martin@exemple.fr</a
+              >
+            </li>
+
+            <li>
+              <span><img src="/image/lieu.webp" alt="localisation" /></span
+              >Localisation<br /><a href="lieu">Orléans, Centre Val de Loire</a>
+            </li>
+
+            <li>
+              <span><img src="/image/lien.webp" alt="site" /></span>GitHub<a
+                href="lien"
+                >github.com/alex-martin-dev</a
+              >
+            </li>
+          </ul>
+        </address>
+      </section>
+
+      <div class="message">
+        <label for="nom">Nom complet *</label>
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          placeholder="Ex : John Doe"
+          required
+        />
+
+        <label for="email">Adresse e-mail *</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Ex : johndoe@monsite.fr"
+          required
+        />
+
+        <label for="message">Message *</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Votre message..."
+          rows="6"
+          maxlength="250"
+        >
+        </textarea>
+      </div>
+
+      <div class="end">
+        <svg
+          class="site-logo"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 100 100"
+          width="50"
+          height="50"
+        >
+          <circle cx="50" cy="50" r="50" fill="#D8DEEB"></circle>
+          <text
+            x="50"
+            y="50"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, sans-serif"
+            font-size="40"
+            font-weight="bold"
+            fill="#1F2A44"
+          >
+            AM
+          </text>
+        </svg>
+        <small class="copyright-text"
+          >© 2026 Alex Martin — Tous droits réservés</small
+        >
+
+        <svg
+          class="site-lien"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 100 100"
+          width="50"
+          height="50"
+        >
+          <circle cx="50" cy="50" r="50" fill="#D8DEEB"></circle>
+          <text
+            x="50"
+            y="50"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, sans-serif"
+            font-size="40"
+            font-weight="bold"
+            fill="#1F2A44"
+          >
+            <a href="www.github.com/alex-martin-dev">GH</a>
+          </text>
+        </svg>
+
+        <svg
+          class="site-lien"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 100 100"
+          width="50"
+          height="50"
+        >
+          <circle cx="50" cy="50" r="50" fill="#D8DEEB"></circle>
+          <text
+            x="50"
+            y="50"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, sans-serif"
+            font-size="40"
+            font-weight="bold"
+            fill="#1F2A44"
+          >
+            <a href="www.linkedin.com">IN</a>
+          </text>
+        </svg>
+
+        <svg
+          class="site-lien"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 100 100"
+          width="50"
+          height="50"
+        >
+          <circle cx="50" cy="50" r="50" fill="#D8DEEB"></circle>
+          <text
+            x="50"
+            y="50"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, sans-serif"
+            font-size="40"
+            font-weight="bold"
+            fill="#1F2A44"
+          >
+            <a
+              href="mailto:alex.martin@exemple.fr
+"
+            >
+              @
+            </a>
+          </text>
+        </svg>
+      </div>
+    </footer>
   </body>
 </html>
