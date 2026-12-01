@@ -3,3 +3,58 @@
   margin: 0;
   padding: 0;
 }
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #f4f6f8;
+  color: #1f2933;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#main-header {
+  background-color: #003049;
+  color: #fdf0d5;
+  padding: 20px 40px;
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+#main-content {
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: grid;
+  gap: 40px;
+}
+
+.navbar {
+  justify-self: end;
+}
+
+.nav-list {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: inherit;
+  padding: 8px 12px;
+}
+
+.nav-item a:hover {
+  background: #1f2933;
+}
