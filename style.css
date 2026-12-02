@@ -3,7 +3,7 @@
   margin: 0;
   padding: 0;
 }
-
+/*Mis en forme du body*/
 body {
   font-family: Arial, sans-serif;
   line-height: 1.5;
@@ -12,7 +12,7 @@ body {
   min-height: 100vh;
   display: grid;
 }
-
+/*Spéciifer une largeur et  une hauteur sur les images*/
 img {
   max-width: 100%;
   height: auto;
@@ -28,7 +28,7 @@ h2 {
 p {
   color: #0f766e;
 }
-
+/*Personnalisation du header général*/
 #main-header {
   background-color: #ffffff;
   color: #0f172a;
@@ -49,14 +49,14 @@ p {
   gap: 20px;
   list-style: none;
 }
-
+/* Mise en forme des liens de navigation dans le header*/
 .nav-item a {
   text-decoration: none;
   color: inherit;
   padding: 8px 12px;
   justify-self: center;
 }
-
+/* Créer un effet lors du survol du curseur sur le lien */
 .nav-item a:hover {
   background: #1f2933;
 }
@@ -115,7 +115,7 @@ button {
 .comp li {
   list-style: none;
 }
-
+/* Mise en forme des `badges` : bordure, couleur de fond et couleur du texte */
 .badge,
 .badge1,
 .badge2 {
@@ -147,11 +147,11 @@ button {
   background-color: #0f172a;
   flex-basis: auto;
 }
-
+/* Personnalisation du texte copyright*/
 .copyright-text {
   color: #ffffff;
 }
-
+/* Intégration du responsive pour tablette*/
 @media screen and (max-width: 768px) {
   #main-header {
     grid-template-columns: 1fr;
